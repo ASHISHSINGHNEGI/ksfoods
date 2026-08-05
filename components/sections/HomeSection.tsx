@@ -16,7 +16,14 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
     "Innovation",
     "Respect",
   ];
-  const products = ["Rice", "Saffron", "Dates", "Sesame", "Chickpeas", "Flour"];
+  const products = [
+    { name: "Rice", image: "/images/products/rice.avif" },
+    { name: "Saffron", image: "/images/products/saffron.avif" },
+    { name: "Dates", image: "/images/products/dates.avif" },
+    { name: "Sesame", image: "/images/products/sesame.avif" },
+    { name: "Chickpeas", image: "/images/products/chickpeas.avif" },
+    { name: "Flour", image: "/images/products/flour.avif" },
+  ];
   const why = [
     "Legacy-led leadership",
     "Careful sourcing",
@@ -30,7 +37,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       {/* HERO */}
       <div
         className="relative bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/images/hero-bg.png')" }}
+        style={{ backgroundImage: "url('/images/hero-bg.avif')" }}
       >
         <div className="absolute inset-0 bg-black/60"></div>
         <div className="relative max-w-[1180px] mx-auto px-5 md:px-8 pt-24 md:pt-[140px] pb-24 md:pb-[140px]">
@@ -119,9 +126,9 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
           </Button>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 md:gap-5">
-          {products.map((p) => (
+          {products.map((p, i) => (
             <div
-              key={p}
+              key={i}
               style={{
                 border: `1px solid ${C.border}`,
                 padding: "28px 20px",
@@ -138,7 +145,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
                   color: C.text,
                 }}
               >
-                {p}
+                {p.name}
               </div>
             </div>
           ))}
