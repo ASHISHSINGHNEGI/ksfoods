@@ -1,11 +1,11 @@
-import React from "react";
+import Image from "next/image";
 import { C } from "../constants";
+import { Button } from "../ui/Button";
+import { Divider } from "../ui/Divider";
 import { Eyebrow } from "../ui/Eyebrow";
 import { H2 } from "../ui/H2";
-import { Button } from "../ui/Button";
 import { PhotoBlock } from "../ui/PhotoBlock";
 import { Sprout } from "../ui/Sprout";
-import { Divider } from "../ui/Divider";
 
 export function Home({ setPage }: { setPage: (page: string) => void }) {
   const values = [
@@ -129,23 +129,37 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
           {products.map((p, i) => (
             <div
               key={i}
+              className="flex flex-col overflow-hidden rounded-md"
               style={{
                 border: `1px solid ${C.border}`,
-                padding: "28px 20px",
                 textAlign: "center",
                 background: C.bg,
               }}
             >
-              <Sprout w={28} />
               <div
-                style={{
-                  fontFamily: "Fraunces, serif",
-                  fontSize: 17,
-                  marginTop: 14,
-                  color: C.text,
-                }}
+                className="relative w-full h-28 md:h-32 border-b"
+                style={{ borderColor: C.border }}
               >
-                {p.name}
+                <Image
+                  src={p.image}
+                  alt={p.name}
+                  fill
+                  unoptimized
+                  style={{ objectFit: "cover" }}
+                />
+              </div>
+              <div className="p-4 flex flex-col items-center justify-center">
+                <Sprout w={24} />
+                <div
+                  style={{
+                    fontFamily: "Fraunces, serif",
+                    fontSize: 16,
+                    marginTop: 8,
+                    color: C.text,
+                  }}
+                >
+                  {p.name}
+                </div>
               </div>
             </div>
           ))}
