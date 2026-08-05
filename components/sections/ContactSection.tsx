@@ -14,19 +14,10 @@ const inputStyle = {
 
 export function ContactSection() {
   return (
-    <div
-      style={{
-        maxWidth: 720,
-        margin: "0 auto",
-        padding: "100px 32px",
-        textAlign: "center",
-      }}
-    >
+    <div className="max-w-[720px] mx-auto py-16 md:py-[100px] px-5 md:px-8 text-center">
       <Eyebrow>Contact</Eyebrow>
       <H2>Let&apos;s Build Something Meaningful Together.</H2>
-      <div
-        style={{ marginTop: 40, display: "grid", gap: 16, textAlign: "left" }}
-      >
+      <div className="mt-8 md:mt-10 grid gap-4 text-left">
         <input placeholder="Full name" style={inputStyle} />
         <input placeholder="Company" style={inputStyle} />
         <input placeholder="Email" style={inputStyle} />

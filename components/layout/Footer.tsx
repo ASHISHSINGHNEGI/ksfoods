@@ -5,31 +5,15 @@ import { Mark } from "../ui/Mark";
 export function Footer({ setPage }: { setPage: (page: string) => void }) {
   return (
     <div
+      className="px-5 md:px-8 py-10 md:py-[60px] pb-8 md:pb-[30px]"
       style={{
         background: C.charcoal,
         color: C.ivory,
-        padding: "60px 32px 30px",
       }}
     >
-      <div
-        style={{
-          maxWidth: 1180,
-          margin: "0 auto",
-          display: "flex",
-          justifyContent: "space-between",
-          flexWrap: "wrap",
-          gap: 40,
-        }}
-      >
-        <div style={{ maxWidth: 320 }}>
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: 10,
-              marginBottom: 14,
-            }}
-          >
+      <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row justify-between flex-wrap gap-10 md:gap-10">
+        <div className="max-w-[320px]">
+          <div className="flex items-center gap-2.5 mb-3.5">
             <Mark size={30} color={C.ivory} gold={C.goldSoft} />
             <span
               style={{
@@ -52,7 +36,7 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
             Sourced with Care, Shared with the World.
           </p>
         </div>
-        <div style={{ display: "flex", gap: 60, flexWrap: "wrap" }}>
+        <div className="flex flex-col sm:flex-row gap-10 md:gap-[60px] flex-wrap">
           <div>
             <div
               style={{
@@ -133,11 +117,9 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
         </div>
       </div>
       <div
+        className="max-w-[1180px] mx-auto mt-10 pt-6 border-t"
         style={{
-          maxWidth: 1180,
-          margin: "40px auto 0",
-          paddingTop: 24,
-          borderTop: `1px solid ${C.ivory}22`,
+          borderColor: `${C.ivory}22`,
           fontFamily: "Work Sans",
           fontSize: 12,
           color: C.ivory + "77",

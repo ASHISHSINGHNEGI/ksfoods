@@ -8,12 +8,12 @@ export function KhandaanSection() {
   return (
     <>
       <div
+        className="pt-16 md:pt-[100px] pb-16 md:pb-[80px] px-5 md:px-8"
         style={{
           background: `linear-gradient(180deg, ${C.maroonSoft} 0%, ${C.ivory} 100%)`,
-          padding: "100px 32px 80px",
         }}
       >
-        <div style={{ maxWidth: 1180, margin: "0 auto", textAlign: "center" }}>
+        <div className="max-w-[1180px] mx-auto text-center flex flex-col items-center">
           <Sprout w={40} color={C.maroon} />
           <h1
             style={{
@@ -55,16 +55,7 @@ export function KhandaanSection() {
           </div>
         </div>
       </div>
-      <div
-        style={{
-          maxWidth: 1180,
-          margin: "0 auto",
-          padding: "80px 32px",
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))",
-          gap: 30,
-        }}
-      >
+      <div className="max-w-[1180px] mx-auto py-16 md:py-[80px] px-5 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-[30px]">
         <PhotoBlock label="Multi-generational Dining" tone="maroon" h={300} />
         <PhotoBlock label="Wholesome Everyday Meals" tone="maroon" h={300} />
       </div>

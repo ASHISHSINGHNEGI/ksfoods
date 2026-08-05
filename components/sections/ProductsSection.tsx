@@ -33,7 +33,7 @@ export function ProductsSection() {
     },
   ];
   return (
-    <div style={{ maxWidth: 1180, margin: "0 auto", padding: "100px 32px" }}>
+    <div className="max-w-[1180px] mx-auto px-5 md:px-8 py-16 md:py-[100px]">
       <Eyebrow>Product Portfolio</Eyebrow>
       <H2>Every category, export-ready.</H2>
       <p
@@ -48,27 +48,14 @@ export function ProductsSection() {
         Overview · Key Features · Applications · Packaging · Private Label · Why
         KS Foods — the same standard structure across every category.
       </p>
-      <div
-        style={{
-          marginTop: 60,
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))",
-          gap: 40,
-        }}
-      >
+      <div className="mt-10 md:mt-[60px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
         {cats.map((c) => (
           <div
             key={c.name}
-            style={{ border: `1px solid ${C.charcoal}14`, padding: 28 }}
+            className="p-6 md:p-7"
+            style={{ border: `1px solid ${C.charcoal}14` }}
           >
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: 12,
-                marginBottom: 18,
-              }}
-            >
+            <div className="flex items-center gap-3 mb-4 md:mb-[18px]">
               <Sprout w={26} />
               <div
                 style={{
@@ -80,7 +67,7 @@ export function ProductsSection() {
                 {c.name}
               </div>
             </div>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+            <div className="flex flex-wrap gap-2">
               {c.varieties.map((v) => (
                 <span
                   key={v}

@@ -1,8 +1,15 @@
-import React from "react";
+import React, { useState } from "react";
+import Image from "next/image";
 import { C } from "../constants";
-import { Mark } from "../ui/Mark";
 
-export function Nav({ page, setPage }: { page: string; setPage: (page: string) => void }) {
+export function Nav({
+  page,
+  setPage,
+}: {
+  page: string;
+  setPage: (page: string) => void;
+}) {
+  const [isOpen, setIsOpen] = useState(false);
   const items = [
     ["home", "Home"],
     ["story", "Our Story"],
@@ -12,48 +19,32 @@ export function Nav({ page, setPage }: { page: string; setPage: (page: string) =
   ];
   return (
     <div
+      className="sticky top-0 z-50 border-b"
       style={{
-        position: "sticky",
-        top: 0,
-        zIndex: 50,
         background: C.ivory + "F2",
         backdropFilter: "blur(6px)",
-        borderBottom: `1px solid ${C.charcoal}14`,
+        borderColor: `${C.charcoal}14`,
       }}
     >
-      <div
-        style={{
-          maxWidth: 1180,
-          margin: "0 auto",
-          padding: "16px 32px",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-        }}
-      >
+      <div className="max-w-[1180px] mx-auto px-5 md:px-[30px] py-4 flex items-center justify-between">
         <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 10,
-            cursor: "pointer",
+          className="flex items-center gap-2.5 cursor-pointer"
+          onClick={() => {
+            setPage("home");
+            setIsOpen(false);
           }}
-          onClick={() => setPage("home")}
         >
-          <Mark size={34} />
-          <div
-            style={{
-              fontFamily: "Fraunces, serif",
-              fontWeight: 600,
-              fontSize: 18,
-              color: C.charcoal,
-              letterSpacing: "0.01em",
-            }}
-          >
-            KS FOODS
-          </div>
+          <Image
+            src="/logo/3.avif"
+            alt="KS Foods Logo"
+            width={80}
+            height={36}
+            style={{ objectFit: "contain" }}
+          />
         </div>
-        <div style={{ display: "flex", gap: 30 }}>
+
+        {/* Desktop Menu */}
+        <div className="hidden md:flex gap-[30px]">
           {items.map(([key, label]) => (
             <button
               key={key}
@@ -83,7 +74,53 @@ export function Nav({ page, setPage }: { page: string; setPage: (page: string) =
             </button>
           ))}
         </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="md:hidden p-2 text-gray-600 focus:outline-none"
+          onClick={() => setIsOpen(!isOpen)}
+        >
+          {isOpen ? (
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          ) : (
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          )}
+        </button>
       </div>
+
+      {/* Mobile Menu Dropdown */}
+      {isOpen && (
+        <div
+          className="md:hidden flex flex-col border-t px-5 py-4 gap-4"
+          style={{ borderColor: `${C.charcoal}14`, background: C.ivory }}
+        >
+          {items.map(([key, label]) => (
+            <button
+              key={key}
+              onClick={() => {
+                setPage(key);
+                setIsOpen(false);
+              }}
+              className="text-left py-2"
+              style={{
+                background: "none",
+                border: "none",
+                fontFamily: "Work Sans",
+                fontSize: 16,
+                color:
+                  page === key
+                    ? key === "khandaan"
+                      ? C.maroon
+                      : C.green
+                    : C.charcoal + "b0",
+                fontWeight: page === key ? 600 : 400,
+              }}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

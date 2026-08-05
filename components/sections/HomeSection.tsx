@@ -28,17 +28,8 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
   return (
     <>
       {/* HERO */}
-      <div
-        style={{ padding: "100px 32px 90px", maxWidth: 1180, margin: "0 auto" }}
-      >
-        <div
-          style={{
-            display: "flex",
-            gap: 60,
-            alignItems: "center",
-            flexWrap: "wrap",
-          }}
-        >
+      <div className="max-w-[1180px] mx-auto px-5 md:px-8 pt-16 md:pt-[100px] pb-14 md:pb-[90px]">
+        <div className="flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
           <div style={{ flex: "1 1 460px" }}>
             <Eyebrow>Global Food Sourcing · Since Generations</Eyebrow>
             <h1
@@ -119,17 +110,8 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       <Divider />
 
       {/* PRODUCTS STRIP */}
-      <div style={{ padding: "0 32px 90px", maxWidth: 1180, margin: "0 auto" }}>
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "flex-end",
-            marginBottom: 40,
-            flexWrap: "wrap",
-            gap: 16,
-          }}
-        >
+      <div className="max-w-[1180px] mx-auto px-5 md:px-8 pb-16 md:pb-[90px]">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 md:mb-10 flex-wrap gap-4">
           <div>
             <Eyebrow>Portfolio</Eyebrow>
             <H2>Six categories. One standard of care.</H2>
@@ -138,13 +120,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
             View All Products
           </Button>
         </div>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(160px,1fr))",
-            gap: 20,
-          }}
-        >
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 md:gap-5">
           {products.map((p) => (
             <div
               key={p}
@@ -172,18 +148,11 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* WHY KS FOODS */}
-      <div style={{ background: C.ivoryDeep, padding: "90px 32px" }}>
-        <div style={{ maxWidth: 1180, margin: "0 auto" }}>
+      <div className="py-16 md:py-[90px] px-5 md:px-8" style={{ background: C.ivoryDeep }}>
+        <div className="max-w-[1180px] mx-auto">
           <Eyebrow>Why KS Foods</Eyebrow>
           <H2>Built on relationships, not transactions.</H2>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))",
-              gap: 30,
-              marginTop: 44,
-            }}
-          >
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-[30px] mt-8 md:mt-11">
             {why.map((w, i) => (
               <div key={w} style={{ display: "flex", gap: 16 }}>
                 <div
@@ -213,14 +182,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* VALUES */}
-      <div
-        style={{
-          padding: "90px 32px",
-          maxWidth: 1180,
-          margin: "0 auto",
-          textAlign: "center",
-        }}
-      >
+      <div className="py-16 md:py-[90px] px-5 md:px-8 max-w-[1180px] mx-auto text-center">
         <Eyebrow>Core Values</Eyebrow>
         <H2>Integrity, quality, and everything that follows.</H2>
         <div
@@ -251,17 +213,8 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* KHANDAAN TEASER */}
-      <div style={{ background: C.maroonSoft, padding: "90px 32px" }}>
-        <div
-          style={{
-            maxWidth: 1180,
-            margin: "0 auto",
-            display: "flex",
-            gap: 60,
-            alignItems: "center",
-            flexWrap: "wrap",
-          }}
-        >
+      <div className="py-16 md:py-[90px] px-5 md:px-8" style={{ background: C.maroonSoft }}>
+        <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
           <div style={{ flex: "1 1 340px" }}>
             <PhotoBlock label="Family Dining Moment" tone="maroon" h={280} />
           </div>
@@ -302,7 +255,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* CTA */}
-      <div style={{ padding: "100px 32px", textAlign: "center" }}>
+      <div className="py-16 md:py-[100px] px-5 md:px-8 text-center">
         <H2>Let's Build Something Meaningful Together.</H2>
         <div style={{ marginTop: 30 }}>
           <Button onClick={() => setPage("contact")}>

@@ -14,7 +14,7 @@ export function StorySection() {
     "Future Vision",
   ];
   return (
-    <div style={{ maxWidth: 1180, margin: "0 auto", padding: "100px 32px" }}>
+    <div className="max-w-[1180px] mx-auto px-5 md:px-8 py-16 md:py-[100px]">
       <Eyebrow>Chairman's Story</Eyebrow>
       <H2>Mr. Kawaljit Singh Arora</H2>
       <p
@@ -30,15 +30,11 @@ export function StorySection() {
         An entrepreneurial journey from early inspiration to global food
         leadership — the philosophy and vision behind KS Foods.
       </p>
-      <div style={{ marginTop: 60, display: "flex", flexWrap: "wrap", gap: 0 }}>
+      <div className="mt-10 md:mt-[60px] grid grid-cols-2 md:grid-cols-3 lg:flex lg:flex-wrap gap-6 lg:gap-0">
         {timeline.map((t, i) => (
           <div
             key={t}
-            style={{
-              flex: "1 1 160px",
-              padding: "0 18px 30px 0",
-              position: "relative",
-            }}
+            className="flex-1 lg:basis-[160px] pb-6 md:pb-[30px] lg:pr-[18px] relative"
           >
             <div
               style={{
@@ -77,13 +73,7 @@ export function StorySection() {
         ))}
       </div>
       <Divider />
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))",
-          gap: 30,
-        }}
-      >
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-[30px]">
         <div>
           <Eyebrow>Vision</Eyebrow>
           <p
