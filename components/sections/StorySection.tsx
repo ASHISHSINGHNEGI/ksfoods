@@ -65,7 +65,7 @@ export function StorySection() {
                   right: 0,
                   width: "60%",
                   height: 1,
-                  background: C.gold + "55",
+                  background: C.goldAlpha,
                 }}
               />
             )}
