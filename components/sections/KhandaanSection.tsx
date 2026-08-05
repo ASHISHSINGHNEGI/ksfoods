@@ -1,8 +1,7 @@
-import React from "react";
 import { C } from "../constants";
-import { Sprout } from "../ui/Sprout";
 import { Button } from "../ui/Button";
 import { PhotoBlock } from "../ui/PhotoBlock";
+import { Sprout } from "../ui/Sprout";
 
 export function KhandaanSection() {
   return (

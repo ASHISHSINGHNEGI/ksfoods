@@ -28,79 +28,77 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
   return (
     <>
       {/* HERO */}
-      <div className="max-w-[1180px] mx-auto px-5 md:px-8 pt-16 md:pt-[100px] pb-14 md:pb-[90px]">
-        <div className="flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
-          <div style={{ flex: "1 1 460px" }}>
-            <Eyebrow>Global Food Sourcing · Since Generations</Eyebrow>
-            <h1
-              style={{
-                fontFamily: "Fraunces, serif",
-                fontWeight: 500,
-                fontSize: "clamp(38px,5vw,60px)",
-                color: C.charcoal,
-                lineHeight: 1.08,
-                margin: 0,
-              }}
-            >
-              Premium Food.
-              <br />
-              Trusted Partnerships.
-            </h1>
-            <p
-              style={{
-                fontFamily: "Work Sans",
-                fontSize: 16.5,
-                color: C.charcoal + "b0",
-                lineHeight: 1.7,
-                marginTop: 24,
-                maxWidth: 460,
-              }}
-            >
-              At KS Foods we carefully source premium agricultural products and
-              proudly share them with customers across the globe. Every shipment
-              reflects our commitment to quality, integrity and enduring
-              relationships.
-            </p>
-            <div style={{ display: "flex", gap: 14, marginTop: 36 }}>
-              <Button onClick={() => setPage("products")}>
-                Explore Products
-              </Button>
-              <Button kind="ghost" onClick={() => setPage("contact")}>
-                Request Catalogue
-              </Button>
-            </div>
-          </div>
-          <div style={{ flex: "1 1 360px", position: "relative" }}>
-            <PhotoBlock
-              label="Founder Portrait — Warehouse"
-              tone="green"
-              h={340}
-            />
-            <div
-              style={{
-                position: "absolute",
-                bottom: -30,
-                left: -30,
-                background: C.ivory,
-                border: `1px solid ${C.charcoal}14`,
-                padding: "16px 20px",
-                display: "flex",
-                gap: 12,
-                alignItems: "center",
-              }}
-            >
-              <Sprout w={22} />
-              <div
+      <div
+        className="relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/images/hero-bg.png')" }}
+      >
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="relative max-w-[1180px] mx-auto px-5 md:px-8 pt-24 md:pt-[140px] pb-24 md:pb-[140px]">
+          <div className="flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
+            <div style={{ flex: "1 1 460px", maxWidth: 640 }}>
+              <Eyebrow>FROM NATURE&apos;S FINEST ORIGINS</Eyebrow>
+              <h1
                 style={{
                   fontFamily: "Fraunces, serif",
-                  fontStyle: "italic",
-                  fontSize: 14,
-                  color: C.charcoal,
+                  fontWeight: 500,
+                  fontSize: "clamp(42px,6vw,72px)",
+                  color: "#ffffff",
+                  lineHeight: 1.1,
+                  margin: "12px 0 24px",
                 }}
               >
-                Rooted in Legacy.
+                Premium Saffron,
                 <br />
-                Growing with the World.
+                Dates & Rice
+              </h1>
+              <div
+                style={{
+                  fontFamily: "Work Sans",
+                  fontSize: 14,
+                  letterSpacing: "0.1em",
+                  color: "#ffffff",
+                  marginBottom: 16,
+                  fontWeight: 600,
+                  textTransform: "uppercase",
+                }}
+              >
+                SOURCED GLOBALLY. DELIVERED WITH TRUST.
+              </div>
+              <p
+                style={{
+                  fontFamily: "Work Sans",
+                  fontSize: 17,
+                  color: "rgba(255,255,255,0.85)",
+                  lineHeight: 1.6,
+                  maxWidth: 500,
+                  marginBottom: 36,
+                }}
+              >
+                KS Foods is a trusted name in the export of premium quality
+                Saffron, Dates & Rice, delivering purity, taste and excellence
+                across the world.
+              </p>
+              <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
+                <Button onClick={() => setPage("products")}>
+                  EXPLORE PRODUCTS &gt;
+                </Button>
+                <div onClick={() => setPage("story")}>
+                  <button
+                    style={{
+                      fontFamily: "Work Sans",
+                      fontSize: 14,
+                      padding: "12px 24px",
+                      background: "transparent",
+                      color: "#fff",
+                      border: "1px solid rgba(255,255,255,0.4)",
+                      cursor: "pointer",
+                      textTransform: "uppercase",
+                      letterSpacing: "0.05em",
+                    }}
+                  >
+                    ABOUT US
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -148,7 +146,10 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* WHY KS FOODS */}
-      <div className="py-16 md:py-[90px] px-5 md:px-8" style={{ background: C.ivoryDeep }}>
+      <div
+        className="py-16 md:py-[90px] px-5 md:px-8"
+        style={{ background: C.ivoryDeep }}
+      >
         <div className="max-w-[1180px] mx-auto">
           <Eyebrow>Why KS Foods</Eyebrow>
           <H2>Built on relationships, not transactions.</H2>
@@ -213,7 +214,10 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* KHANDAAN TEASER */}
-      <div className="py-16 md:py-[90px] px-5 md:px-8" style={{ background: C.maroonSoft }}>
+      <div
+        className="py-16 md:py-[90px] px-5 md:px-8"
+        style={{ background: C.maroonSoft }}
+      >
         <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
           <div style={{ flex: "1 1 340px" }}>
             <PhotoBlock label="Family Dining Moment" tone="maroon" h={280} />
@@ -256,7 +260,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
 
       {/* CTA */}
       <div className="py-16 md:py-[100px] px-5 md:px-8 text-center">
-        <H2>Let's Build Something Meaningful Together.</H2>
+        <H2>Let&apos;s Build Something Meaningful Together.</H2>
         <div style={{ marginTop: 30 }}>
           <Button onClick={() => setPage("contact")}>
             Start a Conversation
