@@ -21,9 +21,9 @@ export function Nav({
     <div
       className="sticky top-0 z-50 border-b"
       style={{
-        background: C.ivory + "F2",
+        background: C.bg + "F2",
         backdropFilter: "blur(6px)",
-        borderColor: `${C.charcoal}14`,
+        borderColor: C.border,
       }}
     >
       <div className="max-w-[1180px] mx-auto px-5 md:px-[30px] py-4 flex items-center justify-between">
@@ -60,13 +60,13 @@ export function Nav({
                   page === key
                     ? key === "khandaan"
                       ? C.maroon
-                      : C.green
-                    : C.charcoal + "b0",
+                      : C.gold
+                    : C.textMuted,
                 fontWeight: page === key ? 600 : 400,
                 paddingBottom: 4,
                 borderBottom:
                   page === key
-                    ? `2px solid ${key === "khandaan" ? C.maroon : C.green}`
+                    ? `2px solid ${key === "khandaan" ? C.maroon : C.gold}`
                     : "2px solid transparent",
               }}
             >
@@ -77,7 +77,7 @@ export function Nav({
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden p-2 text-gray-600 focus:outline-none"
+          className="md:hidden p-2 text-[#EBE8DF] focus:outline-none"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? (
@@ -92,7 +92,7 @@ export function Nav({
       {isOpen && (
         <div
           className="md:hidden flex flex-col border-t px-5 py-4 gap-4"
-          style={{ borderColor: `${C.charcoal}14`, background: C.ivory }}
+          style={{ borderColor: C.border, background: C.bg }}
         >
           {items.map(([key, label]) => (
             <button
@@ -111,8 +111,8 @@ export function Nav({
                   page === key
                     ? key === "khandaan"
                       ? C.maroon
-                      : C.green
-                    : C.charcoal + "b0",
+                      : C.gold
+                    : C.textMuted,
                 fontWeight: page === key ? 600 : 400,
               }}
             >

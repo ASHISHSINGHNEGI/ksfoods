@@ -7,8 +7,9 @@ const inputStyle = {
   fontFamily: "Work Sans",
   fontSize: 14,
   padding: "13px 16px",
-  border: `1px solid ${C.charcoal}22`,
-  background: C.ivory,
+  border: `1px solid ${C.border}`,
+  background: C.bgDeep,
+  color: C.text,
   outline: "none",
 };
 

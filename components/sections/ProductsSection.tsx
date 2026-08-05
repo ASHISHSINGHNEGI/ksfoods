@@ -40,7 +40,7 @@ export function ProductsSection() {
         style={{
           fontFamily: "Work Sans",
           fontSize: 15,
-          color: C.charcoal + "99",
+          color: C.textMuted,
           marginTop: 14,
           maxWidth: 560,
         }}
@@ -53,7 +53,7 @@ export function ProductsSection() {
           <div
             key={c.name}
             className="p-6 md:p-7"
-            style={{ border: `1px solid ${C.charcoal}14` }}
+            style={{ border: `1px solid ${C.border}` }}
           >
             <div className="flex items-center gap-3 mb-4 md:mb-[18px]">
               <Sprout w={26} />
@@ -61,7 +61,7 @@ export function ProductsSection() {
                 style={{
                   fontFamily: "Fraunces, serif",
                   fontSize: 22,
-                  color: C.charcoal,
+                  color: C.text,
                 }}
               >
                 {c.name}
@@ -74,8 +74,8 @@ export function ProductsSection() {
                   style={{
                     fontFamily: "Work Sans",
                     fontSize: 12.5,
-                    background: C.ivoryDeep,
-                    color: C.charcoal + "aa",
+                    background: C.bgDeep,
+                    color: C.textMuted,
                     padding: "6px 12px",
                   }}
                 >

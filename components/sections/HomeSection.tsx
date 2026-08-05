@@ -123,10 +123,10 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
             <div
               key={p}
               style={{
-                border: `1px solid ${C.charcoal}14`,
+                border: `1px solid ${C.border}`,
                 padding: "28px 20px",
                 textAlign: "center",
-                background: C.ivory,
+                background: C.bg,
               }}
             >
               <Sprout w={28} />
@@ -135,7 +135,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
                   fontFamily: "Fraunces, serif",
                   fontSize: 17,
                   marginTop: 14,
-                  color: C.charcoal,
+                  color: C.text,
                 }}
               >
                 {p}
@@ -148,7 +148,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       {/* WHY KS FOODS */}
       <div
         className="py-16 md:py-[90px] px-5 md:px-8"
-        style={{ background: C.ivoryDeep }}
+        style={{ background: C.bgDeep }}
       >
         <div className="max-w-[1180px] mx-auto">
           <Eyebrow>Why KS Foods</Eyebrow>
@@ -170,7 +170,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
                   style={{
                     fontFamily: "Work Sans",
                     fontSize: 15,
-                    color: C.charcoal + "cc",
+                    color: C.textMuted,
                     paddingTop: 3,
                   }}
                 >
@@ -216,20 +216,20 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       {/* KHANDAAN TEASER */}
       <div
         className="py-16 md:py-[90px] px-5 md:px-8"
-        style={{ background: C.maroonSoft }}
+        style={{ background: C.bgMaroon }}
       >
         <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
           <div style={{ flex: "1 1 340px" }}>
             <PhotoBlock label="Family Dining Moment" tone="maroon" h={280} />
           </div>
           <div style={{ flex: "1 1 380px" }}>
-            <Eyebrow color={C.maroon}>Our Consumer Brand</Eyebrow>
-            <H2 color={C.maroon}>KS Khandaan</H2>
+            <Eyebrow color={C.gold}>Our Consumer Brand</Eyebrow>
+            <H2 color={C.text}>KS Khandaan</H2>
             <p
               style={{
                 fontFamily: "Fraunces, serif",
                 fontStyle: "italic",
-                color: C.maroon + "cc",
+                color: C.goldSoft,
                 fontSize: 18,
                 marginTop: 10,
               }}
@@ -240,7 +240,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
               style={{
                 fontFamily: "Work Sans",
                 fontSize: 15,
-                color: C.charcoal + "aa",
+                color: C.textMuted,
                 lineHeight: 1.7,
                 marginTop: 16,
                 maxWidth: 440,

@@ -8,7 +8,7 @@ export function PhotoBlock({ label, tone = "green", h = 260 }: { label: string, 
       ? `linear-gradient(155deg, ${C.greenDeep} 0%, ${C.green} 100%)`
       : tone === "maroon"
         ? `linear-gradient(155deg, ${C.maroon} 0%, #9C3A47 100%)`
-        : `linear-gradient(155deg, ${C.ivoryDeep} 0%, #E4D9BF 100%)`;
+        : `linear-gradient(155deg, ${C.bgDeep} 0%, #1A1A1A 100%)`;
   return (
     <div
       style={{
@@ -23,14 +23,14 @@ export function PhotoBlock({ label, tone = "green", h = 260 }: { label: string, 
       }}
     >
       <div style={{ position: "absolute", top: 14, right: 14, opacity: 0.35 }}>
-        <Sprout w={30} color={tone === "neutral" ? C.gold : C.ivory} />
+        <Sprout w={30} color={tone === "neutral" ? C.gold : C.text} />
       </div>
       <span
         style={{
           fontFamily: "Work Sans",
           fontSize: 11.5,
           letterSpacing: "0.08em",
-          color: tone === "neutral" ? C.charcoal + "99" : C.ivory + "cc",
+          color: tone === "neutral" ? C.textMuted : C.textMuted,
           textTransform: "uppercase",
         }}
       >

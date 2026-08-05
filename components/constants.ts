@@ -1,13 +1,15 @@
 export const C = {
-  ivory: "#FAF6EE",
-  ivoryDeep: "#F1EADA",
-  charcoal: "#2A2620",
-  green: "#5E8B3C",
-  greenDeep: "#42622A",
-  gold: "#B0863E",
-  goldSoft: "#D9C08C",
-  maroon: "#7A2331",
-  maroonSoft: "#F3E4E1",
+  bg: "#0D0D0D",
+  bgDeep: "#161616",
+  bgMaroon: "#1C1113",
+  text: "#EBE8DF",
+  textMuted: "#9E9A90",
+  green: "#4C6B30",
+  greenDeep: "#2F451B",
+  gold: "#C7A254",
+  goldSoft: "#E3CDA4",
+  maroon: "#8B2B39",
+  border: "#262626",
 };
 
 export const FONTS = `

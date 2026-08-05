@@ -7,14 +7,14 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
     <div
       className="px-5 md:px-8 py-10 md:py-[60px] pb-8 md:pb-[30px]"
       style={{
-        background: C.charcoal,
-        color: C.ivory,
+        background: C.bgDeep,
+        color: C.text,
       }}
     >
       <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row justify-between flex-wrap gap-10 md:gap-10">
         <div className="max-w-[320px]">
           <div className="flex items-center gap-2.5 mb-3.5">
-            <Mark size={30} color={C.ivory} gold={C.goldSoft} />
+            <Mark size={30} color={C.text} gold={C.goldSoft} />
             <span
               style={{
                 fontFamily: "Fraunces, serif",
@@ -29,7 +29,7 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
             style={{
               fontFamily: "Work Sans",
               fontSize: 13.5,
-              color: C.ivory + "aa",
+              color: C.textMuted,
               lineHeight: 1.6,
             }}
           >
@@ -58,7 +58,7 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
                   cursor: "pointer",
                   fontFamily: "Work Sans",
                   fontSize: 13.5,
-                  color: C.ivory + "cc",
+                  color: C.textMuted,
                   marginBottom: 10,
                   textTransform: "capitalize",
                 }}
@@ -88,7 +88,7 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
               style={{
                 fontFamily: "Work Sans",
                 fontSize: 13.5,
-                color: C.ivory + "cc",
+                color: C.textMuted,
                 marginBottom: 10,
               }}
             >
@@ -98,7 +98,7 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
               style={{
                 fontFamily: "Work Sans",
                 fontSize: 13.5,
-                color: C.ivory + "cc",
+                color: C.textMuted,
                 marginBottom: 10,
               }}
             >
@@ -108,7 +108,7 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
               style={{
                 fontFamily: "Work Sans",
                 fontSize: 13.5,
-                color: C.ivory + "cc",
+                color: C.textMuted,
               }}
             >
               Contact Sales
@@ -119,10 +119,10 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
       <div
         className="max-w-[1180px] mx-auto mt-10 pt-6 border-t"
         style={{
-          borderColor: `${C.ivory}22`,
+          borderColor: C.border,
           fontFamily: "Work Sans",
           fontSize: 12,
-          color: C.ivory + "77",
+          color: C.textMuted,
         }}
       >
         © KS Foods · Rice · Saffron · Dates · Sesame · Chickpeas · Flour

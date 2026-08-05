@@ -9,7 +9,7 @@ export function KhandaanSection() {
       <div
         className="pt-16 md:pt-[100px] pb-16 md:pb-[80px] px-5 md:px-8"
         style={{
-          background: `linear-gradient(180deg, ${C.maroonSoft} 0%, ${C.ivory} 100%)`,
+          background: `linear-gradient(180deg, ${C.bgMaroon} 0%, ${C.bg} 100%)`,
         }}
       >
         <div className="max-w-[1180px] mx-auto text-center flex flex-col items-center">
@@ -19,7 +19,7 @@ export function KhandaanSection() {
               fontFamily: "Fraunces, serif",
               fontWeight: 600,
               fontSize: "clamp(36px,5vw,56px)",
-              color: C.maroon,
+              color: C.text,
               margin: "18px 0 4px",
             }}
           >
@@ -39,7 +39,7 @@ export function KhandaanSection() {
             style={{
               fontFamily: "Work Sans",
               fontSize: 15.5,
-              color: C.charcoal + "aa",
+              color: C.textMuted,
               maxWidth: 520,
               margin: "24px auto 0",
               lineHeight: 1.7,

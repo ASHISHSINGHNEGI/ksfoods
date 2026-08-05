@@ -13,17 +13,17 @@ export function Button({
   const styles = {
     primary: {
       background: C.green,
-      color: C.ivory,
+      color: C.text,
       border: `1px solid ${C.green}`,
     },
     ghost: {
       background: "transparent",
-      color: C.charcoal,
-      border: `1px solid ${C.charcoal}55`,
+      color: C.text,
+      border: `1px solid ${C.border}`,
     },
     maroon: {
       background: C.maroon,
-      color: C.ivory,
+      color: C.text,
       border: `1px solid ${C.maroon}`,
     },
     goldline: {

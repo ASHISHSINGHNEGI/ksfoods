@@ -3,7 +3,7 @@ import { C } from "../constants";
 
 export function H2({
   children,
-  color = C.charcoal,
+  color = C.text,
 }: {
   children: React.ReactNode;
   color?: string;

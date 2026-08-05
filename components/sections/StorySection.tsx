@@ -21,7 +21,7 @@ export function StorySection() {
         style={{
           fontFamily: "Work Sans",
           fontSize: 15.5,
-          color: C.charcoal + "aa",
+          color: C.textMuted,
           lineHeight: 1.7,
           maxWidth: 620,
           marginTop: 18,
@@ -51,7 +51,7 @@ export function StorySection() {
                 fontFamily: "Work Sans",
                 fontSize: 14,
                 fontWeight: 500,
-                color: C.charcoal,
+                color: C.text,
                 marginTop: 8,
               }}
             >
@@ -80,7 +80,7 @@ export function StorySection() {
             style={{
               fontFamily: "Fraunces, serif",
               fontSize: 20,
-              color: C.charcoal,
+              color: C.text,
               lineHeight: 1.5,
             }}
           >
@@ -94,7 +94,7 @@ export function StorySection() {
             style={{
               fontFamily: "Fraunces, serif",
               fontSize: 20,
-              color: C.charcoal,
+              color: C.text,
               lineHeight: 1.5,
             }}
           >

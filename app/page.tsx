@@ -23,7 +23,7 @@ export default function App() {
   const Page = pages[page];
   
   return (
-    <div style={{ background: C.ivory, minHeight: "100vh" }}>
+    <div style={{ background: C.bg, minHeight: "100vh", color: C.text }}>
       <style>{FONTS}</style>
       <Nav page={page} setPage={setPage} />
       <Page setPage={setPage} />
