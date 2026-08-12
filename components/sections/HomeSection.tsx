@@ -1,21 +1,14 @@
 import Image from "next/image";
+import { Shield, BadgeCheck, Globe2, Handshake, Lightbulb, Heart } from "lucide-react";
 import { C } from "../constants";
 import { Button } from "../ui/Button";
 import { Divider } from "../ui/Divider";
 import { Eyebrow } from "../ui/Eyebrow";
 import { H2 } from "../ui/H2";
-import { PhotoBlock } from "../ui/PhotoBlock";
 import { Sprout } from "../ui/Sprout";
 
 export function Home({ setPage }: { setPage: (page: string) => void }) {
-  const values = [
-    "Integrity",
-    "Quality",
-    "Responsibility",
-    "Partnership",
-    "Innovation",
-    "Respect",
-  ];
+
   const products = [
     { name: "Rice", image: "/images/products/rice.avif" },
     { name: "Saffron", image: "/images/products/saffron.avif" },
@@ -203,34 +196,96 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
         </div>
       </div>
 
-      {/* VALUES */}
-      <div className="py-16 md:py-[90px] px-5 md:px-8 max-w-[1180px] mx-auto text-center">
-        <Eyebrow>Core Values</Eyebrow>
-        <H2>Integrity, quality, and everything that follows.</H2>
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            flexWrap: "wrap",
-            gap: 14,
-            marginTop: 40,
+      {/* PURPOSE, DIRECTION & VALUES */}
+      <div className="w-full" style={{ background: C.bg, color: C.text }}>
+        {/* A. Vision Block */}
+        <div 
+          className="relative py-24 md:py-[140px] px-5 md:px-8 bg-cover bg-center bg-no-repeat"
+          style={{ 
+            backgroundImage: "url('/images/hero-bg.avif')",
+            backgroundAttachment: "fixed" 
           }}
         >
-          {values.map((v) => (
-            <span
-              key={v}
+          <div className="absolute inset-0 bg-black/70"></div>
+          <div className="relative max-w-[900px] mx-auto text-center">
+            <Eyebrow color={C.gold}>Our Vision</Eyebrow>
+            <h2
               style={{
-                fontFamily: "Work Sans",
-                fontSize: 13.5,
-                border: `1px solid ${C.gold}66`,
-                color: C.greenDeep,
-                padding: "10px 22px",
-                borderRadius: 20,
+                fontFamily: "Fraunces, serif",
+                fontSize: "clamp(32px, 4vw, 48px)",
+                fontWeight: 500,
+                color: "#fff",
+                lineHeight: 1.3,
+                marginTop: 20
               }}
             >
-              {v}
-            </span>
-          ))}
+              To become a globally trusted food company recognised for quality, integrity and lasting partnerships.
+            </h2>
+          </div>
+        </div>
+
+        {/* B. Mission Block */}
+        <div className="py-20 md:py-[120px] px-5 md:px-8" style={{ background: C.bgDeep }}>
+          <div className="max-w-[1000px] mx-auto text-center">
+            <Eyebrow color={C.gold}>Our Mission</Eyebrow>
+            <h2
+              style={{
+                fontFamily: "Fraunces, serif",
+                fontSize: "clamp(28px, 3vw, 42px)",
+                fontWeight: 400,
+                color: C.text,
+                lineHeight: 1.4,
+                marginTop: 20,
+                maxWidth: 800,
+                margin: "20px auto 0"
+              }}
+            >
+              To responsibly source, carefully process and consistently deliver premium food products while creating value for customers, farmers and communities.
+            </h2>
+            
+            <div className="flex justify-center items-center gap-4 md:gap-8 mt-12 opacity-80 flex-wrap">
+               <span className="text-sm font-semibold tracking-widest uppercase" style={{ color: C.gold }}>Farm</span>
+               <div className="w-8 h-px bg-current opacity-30"></div>
+               <span className="text-sm font-semibold tracking-widest uppercase" style={{ color: C.gold }}>Process</span>
+               <div className="w-8 h-px bg-current opacity-30"></div>
+               <span className="text-sm font-semibold tracking-widest uppercase" style={{ color: C.gold }}>Deliver</span>
+               <div className="w-8 h-px bg-current opacity-30"></div>
+               <span className="text-sm font-semibold tracking-widest uppercase" style={{ color: C.gold }}>Community</span>
+            </div>
+          </div>
+        </div>
+
+        {/* C. Core Values Grid */}
+        <div className="py-20 md:py-[120px] px-5 md:px-8" style={{ background: C.bg }}>
+          <div className="max-w-[1180px] mx-auto">
+            <div className="text-center mb-16">
+              <Eyebrow color={C.gold}>What We Stand For</Eyebrow>
+              <H2>Our Core Values</H2>
+            </div>
+            
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-12">
+              {[
+                { name: "Integrity", desc: "We do what is right, even when no one is watching.", icon: <Shield size={36} color={C.gold} strokeWidth={1.5} /> },
+                { name: "Quality", desc: "Every product meets the highest standards from source to shelf.", icon: <BadgeCheck size={36} color={C.gold} strokeWidth={1.5} /> },
+                { name: "Responsibility", desc: "We steward resources, people and the planet with care.", icon: <Globe2 size={36} color={C.gold} strokeWidth={1.5} /> },
+                { name: "Partnership", desc: "We grow stronger by building trust with farmers, customers and communities.", icon: <Handshake size={36} color={C.gold} strokeWidth={1.5} /> },
+                { name: "Innovation", desc: "We continuously improve how we source, process and deliver.", icon: <Lightbulb size={36} color={C.gold} strokeWidth={1.5} /> },
+                { name: "Respect", desc: "We value every person and relationship that brings food to the table.", icon: <Heart size={36} color={C.gold} strokeWidth={1.5} /> },
+              ].map((v, i) => (
+                <div key={i} className="flex flex-col items-center md:items-start text-center md:text-left group">
+                  <div className="mb-6 p-4 rounded-full transition-transform duration-500 group-hover:-translate-y-2" style={{ background: C.bgAlpha }}>
+                    {v.icon}
+                  </div>
+                  <h3 style={{ fontFamily: "Work Sans", fontSize: 22, fontWeight: 600, marginBottom: 12, color: C.text }}>
+                    {v.name}
+                  </h3>
+                  <p style={{ fontFamily: "Work Sans", fontSize: 15, color: C.textMuted, lineHeight: 1.7, fontWeight: 300 }}>
+                    {v.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
 
@@ -240,8 +295,14 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
         style={{ background: C.bgMaroon }}
       >
         <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
-          <div style={{ flex: "1 1 340px" }}>
-            <PhotoBlock label="Family Dining Moment" tone="maroon" h={280} />
+          <div style={{ flex: "1 1 340px", display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <Image
+              src="/logo/3Red.avif"
+              alt="KS Khandaan Logo"
+              width={280}
+              height={280}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <div style={{ flex: "1 1 380px" }}>
             <Eyebrow color={C.gold}>Our Consumer Brand</Eyebrow>

@@ -15,7 +15,7 @@ export function StorySection() {
   ];
   return (
     <div className="max-w-[1180px] mx-auto px-5 md:px-8 py-16 md:py-[100px]">
-      <Eyebrow>Chairman's Story</Eyebrow>
+      <Eyebrow>Chairman&apos;s Story</Eyebrow>
       <H2>Mr. Kawaljit Singh Arora</H2>
       <p
         style={{
