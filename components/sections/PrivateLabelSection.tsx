@@ -147,7 +147,7 @@ export function PrivateLabelSection({ setPage }: { setPage: (page: string) => vo
       <div className="py-20 md:py-[100px] px-5 md:px-8" style={{ background: C.bg }}>
         <div className="max-w-[1180px] mx-auto text-center">
           <H2>What Is Private Label?</H2>
-          <p className="mt-4 text-lg max-w-2xl mx-auto" style={{ color: C.textMuted }}>
+          <p className="mt-4 text-lg max-w-2xl mx-auto text-center" style={{ color: C.textMuted }}>
             We manufacture it. You brand it. You sell it.
           </p>
           
