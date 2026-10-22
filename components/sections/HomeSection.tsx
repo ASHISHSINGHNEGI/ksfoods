@@ -4,7 +4,6 @@ import { Button } from "../ui/Button";
 import { Divider } from "../ui/Divider";
 import { Eyebrow } from "../ui/Eyebrow";
 import { H2 } from "../ui/H2";
-import { PhotoBlock } from "../ui/PhotoBlock";
 import { Sprout } from "../ui/Sprout";
 
 export function Home({ setPage }: { setPage: (page: string) => void }) {
@@ -204,18 +203,18 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
       </div>
 
       {/* VALUES */}
-      <div className="py-16 md:py-[90px] px-5 md:px-8 max-w-[1180px] mx-auto text-center">
-        <Eyebrow>Core Values</Eyebrow>
-        <H2>Integrity, quality, and everything that follows.</H2>
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            flexWrap: "wrap",
-            gap: 14,
-            marginTop: 40,
-          }}
-        >
+      <div className="py-16 md:py-[90px] px-5 md:px-8">
+        <div className="max-w-[1180px] mx-auto">
+          <Eyebrow>Core Values</Eyebrow>
+          <H2>Integrity, quality, and everything that follows.</H2>
+          <div
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 14,
+              marginTop: 40,
+            }}
+          >
           {values.map((v) => (
             <span
               key={v}
@@ -231,6 +230,7 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
               {v}
             </span>
           ))}
+          </div>
         </div>
       </div>
 
@@ -240,8 +240,14 @@ export function Home({ setPage }: { setPage: (page: string) => void }) {
         style={{ background: C.bgMaroon }}
       >
         <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row gap-10 md:gap-[60px] items-center flex-wrap">
-          <div style={{ flex: "1 1 340px" }}>
-            <PhotoBlock label="Family Dining Moment" tone="maroon" h={280} />
+          <div style={{ flex: "1 1 340px", display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <Image
+              src="/logo/3Red.avif"
+              alt="KS Khandaan Logo"
+              width={280}
+              height={280}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <div style={{ flex: "1 1 380px" }}>
             <Eyebrow color={C.gold}>Our Consumer Brand</Eyebrow>

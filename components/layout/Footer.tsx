@@ -1,6 +1,5 @@
-import React from "react";
+import Image from "next/image";
 import { C } from "../constants";
-import { Mark } from "../ui/Mark";
 
 export function Footer({ setPage }: { setPage: (page: string) => void }) {
   return (
@@ -13,17 +12,14 @@ export function Footer({ setPage }: { setPage: (page: string) => void }) {
     >
       <div className="max-w-[1180px] mx-auto flex flex-col md:flex-row justify-between flex-wrap gap-10 md:gap-10">
         <div className="max-w-[320px]">
-          <div className="flex items-center gap-2.5 mb-3.5">
-            <Mark size={30} color={C.text} gold={C.goldSoft} />
-            <span
-              style={{
-                fontFamily: "Fraunces, serif",
-                fontSize: 17,
-                fontWeight: 600,
-              }}
-            >
-              KS FOODS
-            </span>
+          <div className="flex items-center mb-3.5">
+            <Image
+              src="/logo/3.avif"
+              alt="KS Foods Logo"
+              width={180}
+              height={50}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <p
             style={{

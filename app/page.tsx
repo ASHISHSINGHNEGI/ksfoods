@@ -1,13 +1,14 @@
 "use client";
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { C, FONTS } from "../components/constants";
-import { Nav } from "../components/layout/Nav";
 import { Footer } from "../components/layout/Footer";
-import { Home } from "../components/sections/HomeSection";
-import { StorySection } from "../components/sections/StorySection";
-import { ProductsSection } from "../components/sections/ProductsSection";
-import { KhandaanSection } from "../components/sections/KhandaanSection";
+import { Nav } from "../components/layout/Nav";
 import { ContactSection } from "../components/sections/ContactSection";
+import { Home } from "../components/sections/HomeSection";
+import { ProductsSection } from "../components/sections/ProductsSection";
+import { StorySection } from "../components/sections/StorySection";
+
+import { PrivateLabelSection } from "../components/sections/PrivateLabelSection";
 
 export default function App() {
   const [page, setPage] = useState("home");
@@ -21,7 +22,8 @@ export default function App() {
     home: Home,
     story: StorySection,
     products: ProductsSection,
-    khandaan: KhandaanSection,
+    // khandaan: KhandaanSection,
+    "private-label": PrivateLabelSection,
     contact: ContactSection,
   };
   

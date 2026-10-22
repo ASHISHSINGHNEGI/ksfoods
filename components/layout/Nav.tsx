@@ -18,7 +18,8 @@ export function Nav({
     ["home", "Home"],
     ["story", "Our Story"],
     ["products", "Products"],
-    ["khandaan", "KS Khandaan"],
+    ["private-label", "Private Label"],
+    // ["khandaan", "KS Khandaan"],
     ["contact", "Contact"],
   ];
   return (
